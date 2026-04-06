@@ -1,3 +1,5 @@
+print("Welcome to the number guessing game!")
+    
 num = int(input("Guess a number from 1-10: "))
 
 if num > 10 or num < 1:
